@@ -1,6 +1,6 @@
 # Rubinot Sprites
 
-Sprite assets from Rubinot (Tibia OT server, 13.10 client), exported from the client's `.spr` into individual PNGs.
+Sprite assets from Rubinot (OpenTibia server, 13.10 client), exported from the client's `.spr` into individual PNGs.
 
 Most files are sheets, not single frames. Dimensions are multiples of the 32×32 base tile, so animation sits inside the same image. An outfit at 256×576 is a 4×9 grid of 64×64 cells, and effects are tall strips of stacked frames.
 
